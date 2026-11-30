@@ -1,0 +1,41 @@
+/* Header-Entwurf fuer landingpage.html */
+.nav { position:sticky; top:0; z-index:100; background:var(--court); }
+html { scroll-padding-top:112px; }
+    .nav-inner { width:calc(100% - 112px); max-width:1440px; min-height:96px; padding:18px 0; gap:28px; }
+    .nav .logo { font-size:1.9rem; }
+    .main-links { display:flex; gap:32px; margin-left:auto; margin-right:20px; color:var(--paper); }
+    .main-links a { font-size:1rem; text-decoration:none; font-weight:500; }
+    .main-links a:hover { color:var(--accent); }
+    .nav .btn { font-size:1rem; padding:12px 22px; }
+    .hero { min-height:0; grid-template-columns:1.1fr 1fr; }
+    .hero-text { padding:64px 56px 56px; align-items:center; }
+    .hero-copy { width:100%; }
+    .eyebrow { font-size:.9rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin-bottom:28px; }
+    .hero h1 { font-size:clamp(4rem,6.6vw,7rem); line-height:.98; letter-spacing:-.015em; }
+    .hero h1 span { display:block; }
+    .hero .lead { font-size:1.2rem; max-width:41ch; margin-top:28px; color:#d4d8e0; line-height:1.55; }
+    .hero .ctas { gap:14px; margin-top:30px; }
+    .hero .btn-big { font-size:1.1rem; padding:16px 24px; }
+    .hero .btn-ghost { border-color:#637086; }
+    .hero-text .arcs { height:78%; opacity:.16; right:-140px; }
+    .hero-photo { order:0; }
+    .hero-img { min-height:0; height:740px; object-position:50% 38%; }
+    .hero-photo::after { display:none; }
+    .hero-proof { display:flex; flex-wrap:wrap; gap:12px 28px; margin-top:42px; padding-top:22px; border-top:1px solid #354159; font-size:.95rem; color:#c7ced9; }
+    .hero-proof strong { color:var(--paper); }
+    @media(max-width:899px) {
+      html { scroll-padding-top:96px; }
+      .nav-inner { width:calc(100% - 40px); min-height:80px; gap:12px; }
+      .nav .logo { font-size:1.5rem; }
+      .nav .btn { padding:10px 12px; font-size:.9rem; }
+      .main-links { display:none; }
+      .hero { display:flex; flex-direction:column; }
+      .hero-text { padding:38px 24px 34px; }
+      .eyebrow { font-size:.8rem; margin-bottom:22px; }
+      .hero h1 { font-size:clamp(3.1rem,10vw,5.6rem); }
+      .hero .lead { font-size:1.05rem; margin-top:22px; }
+      .hero-proof { gap:12px 20px; margin-top:28px; font-size:.9rem; }
+      .hero-img { height:520px; min-height:0; }
+      .hero .btn-big { padding:14px 18px; font-size:1rem; }
+      .hero-text .arcs { right:-100px; }
+    }

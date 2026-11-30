@@ -1,0 +1,22 @@
+import type { Metadata } from "next";
+import { Hero } from "@/components/home/hero";
+import { Services, Process, Gallery, About, Pricing, Experience, Galleries, Faq, Contact } from "@/components/home/sections";
+
+export const metadata: Metadata = { alternates: { canonical: "/" }, openGraph: { url: "/" } };
+
+export default function LandingPage() {
+  return (
+    <main id="inhalt">
+      <Hero />
+      <Services />
+      <Process />
+      <Gallery />
+      <About />
+      <Pricing />
+      <Experience />
+      <Galleries />
+      <Faq />
+      <Contact />
+    </main>
+  );
+}

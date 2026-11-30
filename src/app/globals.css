@@ -1,0 +1,66 @@
+@import "tailwindcss" source("../");
+
+@font-face {
+  font-family: "Big Shoulders";
+  src: url("/fonts/bigshoulders-800.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow";
+  src: url("/fonts/barlow-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow";
+  src: url("/fonts/barlow-500.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow";
+  src: url("/fonts/barlow-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@theme {
+  --color-court: #14213d;
+  --color-court-mid: #26385f;
+  --color-court-deep: #0d172b;
+  --color-paper: #f0eee9;
+  --color-muted: #4a5368;
+  --color-accent: #f26b1d;
+  --color-accent-hover: #ff8238;
+  --font-display: "Big Shoulders", "Arial Narrow", sans-serif;
+  --font-sans: "Barlow", "Segoe UI", Arial, sans-serif;
+  --breakpoint-desktop: 56.25rem;
+}
+
+@layer base {
+  html { scroll-padding-top: 96px; -webkit-text-size-adjust: 100%; }
+  @media (min-width: 900px) { html { scroll-padding-top: 112px; } }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  body { @apply m-0 bg-paper font-sans text-lg leading-[1.55] text-court; }
+  h1, h2, h3 { @apply m-0 font-display font-extrabold tracking-[.005em]; }
+  h2 { font-size: clamp(2.6rem, 5vw, 4.4rem); line-height: .95; }
+  h3 { @apply text-[1.75rem] leading-none; }
+  p { @apply mb-4 max-w-[62ch]; }
+  strong { @apply font-semibold; }
+  a { @apply text-inherit; }
+  img { @apply block h-auto max-w-full; }
+  :focus-visible { @apply outline-3 outline-offset-3 outline-accent; }
+}
+
+/* Reused document typography for the legal pages. */
+@layer components {
+  .legal-copy h1 { @apply mb-8 text-[clamp(3rem,7vw,5rem)] leading-[.95]; }
+  .legal-copy h2 { @apply mt-[34px] mb-2.5 text-[1.9rem] leading-[.95]; }
+  .legal-copy a { @apply underline underline-offset-4; }
+  .faq-item summary { @apply relative cursor-pointer list-none py-[18px] pr-10 text-[1.15rem] font-semibold desktop:text-[1.3rem]; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after { content: "+"; @apply absolute top-2.5 right-1 font-display text-[2rem] font-extrabold; }
+  .faq-item[open] summary::after { content: "−"; }
+  .faq-item p { @apply pb-3.5 desktop:text-[1.2rem]; }
+}

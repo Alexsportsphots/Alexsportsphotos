@@ -1,0 +1,13 @@
+/landingpage.html / 301
+/index.html / 301
+/landingpage / 301
+# Feste Adressen (zuerst)
+/galerien            https://galerie.alexsportsphotos.de/   302
+/insta               https://www.instagram.com/alexsportsphotos.de/   302
+/policy/impressum/   /impressum   301
+/policy/terms/       /impressum   301
+/impressum/          /impressum   301
+/datenschutz/        /datenschutz 301
+/karte/              /karte       301
+# Alte Pixieset-Galerielinks (alexsportsphotos.de/name/) zur neuen Galerie-Adresse
+/:galerie/           https://galerie.alexsportsphotos.de/:galerie/   301
