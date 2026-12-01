@@ -5,7 +5,7 @@ export function Hero() {
   return (
     <section className="flex flex-col bg-court text-paper desktop:grid desktop:grid-cols-[1.1fr_1fr]">
       <div className="relative flex items-center overflow-hidden px-6 pt-[38px] pb-[34px] desktop:px-14 desktop:pt-16 desktop:pb-14">
-        <CourtLines className="top-1/2 -right-[100px] h-[78%] w-auto -translate-y-1/2 opacity-[.16] desktop:-right-[140px]" />
+        <CourtLines className="top-1/2 -right-[100px] h-[78%] w-auto -translate-y-1/2 opacity-[.16] desktop:right-0" />
         <div className="relative w-full">
           <p className="mb-[22px] text-[.8rem] font-semibold tracking-[.14em] text-accent uppercase desktop:mb-7 desktop:text-[.9rem]">Handballfotografie aus Augsburg</p>
           <h1 className="text-[clamp(3.1rem,10vw,5.6rem)] leading-[.98] tracking-[-.015em] desktop:text-[clamp(4rem,6.6vw,7rem)]">
