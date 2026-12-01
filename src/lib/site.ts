@@ -9,8 +9,8 @@ export const site = {
 };
 
 export const navigation = [
-  { label: "Bilder", href: "/#bilder" },
   { label: "Leistungen", href: "/#leistung" },
-  { label: "Preise", href: "/#preise" },
+  { label: "Bilder", href: "/#bilder" },
   { label: "Über mich", href: "/#ich" },
+  { label: "Preise", href: "/#preise" },
 ];
