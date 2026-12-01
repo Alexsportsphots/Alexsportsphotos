@@ -6,7 +6,7 @@ export const metadata: Metadata = { alternates: { canonical: "/" }, openGraph: {
 
 export default function LandingPage() {
   return (
-    <main id="inhalt">
+    <main id="inhalt" className="flex-1">
       <Hero />
       <Services />
       <Process />

@@ -27,7 +27,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body className="flex min-h-dvh flex-col">
         <a href="#inhalt" className="absolute -top-20 left-3 z-[100] bg-accent px-3.5 py-2.5 font-semibold text-court focus:top-3">Zum Inhalt springen</a>
         <SiteHeader />
-        <div className="flex-1">{children}</div>
+        {children}
         <SiteFooter />
       </body>
     </html>

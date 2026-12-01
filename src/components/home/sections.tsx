@@ -38,15 +38,17 @@ export function Gallery() {
 <section className="relative py-[clamp(56px,9vw,120px)] bg-court text-paper [&_h2]:mb-9" aria-labelledby="bilder">
     <div className="mx-auto w-[min(1180px,calc(100%_-_2_*_clamp(20px,5vw,48px)))]">
       <h2 id="bilder">Impressionen aus den letzten Spielen</h2>
-      <div className="grid grid-cols-2 gap-2.5 desktop:grid-cols-3 desktop:gap-3.5">
-<figure className="m-0"><img src="/img/fag-1-1600.jpg" srcSet="/img/fag-1-800.jpg 800w, /img/fag-1-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Göppinger Spieler mit der Nummer 6 springt über den Abwehrspieler zum Wurf" loading="lazy" decoding="async" /></figure>
-<figure className="m-0"><img src="/img/fag-2-1600.jpg" srcSet="/img/fag-2-800.jpg 800w, /img/fag-2-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Spieler wirft im Fallen auf das Tor, der Torwart streckt sich" loading="lazy" decoding="async" /></figure>
-<figure className="m-0"><img src="/img/fag-3-1600.jpg" srcSet="/img/fag-3-800.jpg 800w, /img/fag-3-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Torwart springt mit ausgebreiteten Armen gegen einen Wurf aus dem Rückraum" loading="lazy" decoding="async" /></figure>
-<figure className="m-0"><img src="/img/fag-4-1600.jpg" srcSet="/img/fag-4-800.jpg 800w, /img/fag-4-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Zweikampf am Kreis zwischen Göppingen und der Abwehr in Rot" loading="lazy" decoding="async" /></figure>
-<figure className="m-0"><img src="/img/fag-5-1600.jpg" srcSet="/img/fag-5-800.jpg 800w, /img/fag-5-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Göppinger Spieler mit der Nummer 11 holt im Sprung zum Wurf aus" loading="lazy" decoding="async" /></figure>
-<figure className="m-0"><img src="/img/fag-6-1600.jpg" srcSet="/img/fag-6-800.jpg 800w, /img/fag-6-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Göppinger A-Jugend-Spieler läuft mit dem Ball auf die Abwehr zu" loading="lazy" decoding="async" /></figure>
-      </div>
-      <p className="mt-[18px] text-base opacity-75">Frisch Auf! Göppingen, B- und A-Jugend, November 2026</p>
+      <figure className="m-0">
+      <ul className="m-0 grid list-none grid-cols-2 gap-2.5 p-0 desktop:grid-cols-3 desktop:gap-3.5">
+<li><img src="/img/fag-1-1600.jpg" srcSet="/img/fag-1-800.jpg 800w, /img/fag-1-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Göppinger Spieler mit der Nummer 6 springt über den Abwehrspieler zum Wurf" loading="lazy" decoding="async" /></li>
+<li><img src="/img/fag-2-1600.jpg" srcSet="/img/fag-2-800.jpg 800w, /img/fag-2-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Spieler wirft im Fallen auf das Tor, der Torwart streckt sich" loading="lazy" decoding="async" /></li>
+<li><img src="/img/fag-3-1600.jpg" srcSet="/img/fag-3-800.jpg 800w, /img/fag-3-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Torwart springt mit ausgebreiteten Armen gegen einen Wurf aus dem Rückraum" loading="lazy" decoding="async" /></li>
+<li><img src="/img/fag-4-1600.jpg" srcSet="/img/fag-4-800.jpg 800w, /img/fag-4-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Zweikampf am Kreis zwischen Göppingen und der Abwehr in Rot" loading="lazy" decoding="async" /></li>
+<li><img src="/img/fag-5-1600.jpg" srcSet="/img/fag-5-800.jpg 800w, /img/fag-5-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Göppinger Spieler mit der Nummer 11 holt im Sprung zum Wurf aus" loading="lazy" decoding="async" /></li>
+<li><img src="/img/fag-6-1600.jpg" srcSet="/img/fag-6-800.jpg 800w, /img/fag-6-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Göppinger A-Jugend-Spieler läuft mit dem Ball auf die Abwehr zu" loading="lazy" decoding="async" /></li>
+      </ul>
+      <figcaption className="mt-[18px] text-base opacity-75">Frisch Auf! Göppingen, B- und A-Jugend, November 2026</figcaption>
+      </figure>
     </div>
   </section>
   );
@@ -159,7 +161,7 @@ export function Contact() {
         <ButtonLink href="https://ig.me/m/alexsportsphotos.de" variant="primary">Auf Instagram schreiben</ButtonLink>
         <ButtonLink href="mailto:kontakt@alexsportsphotos.de?subject=Spiel%20anfragen&amp;body=Datum%3A%20%0D%0AVerein%20und%20Mannschaft%3A%20%0D%0AHalle%3A%20%0D%0A" variant="ghost">Mail schreiben</ButtonLink>
       </div>
-      <p className="mt-[22px] font-medium opacity-85">kontakt@alexsportsphotos.de</p>
+      <address className="mt-[22px] font-medium not-italic opacity-85">kontakt@alexsportsphotos.de</address>
     </div>
   </section>
   );
