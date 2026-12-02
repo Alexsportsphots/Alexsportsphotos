@@ -145,3 +145,9 @@
   *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
 }
 
+/* Fixed-width digits stay steady during the soft-focus transitions. */
+.stat-number { display: inline-flex; white-space: pre; vertical-align: top; -webkit-text-stroke: .65px currentColor; }
+.stat-digit { position: relative; display: inline-block; width: .46em; height: 1.12em; line-height: 1.12; overflow: clip; text-align: center; }
+.stat-separator { width: .16em; }
+.stat-digit > span { display: block; }
+.stat-digit-outgoing { position: absolute; inset: 0; opacity: 0; pointer-events: none; }

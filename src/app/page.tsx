@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Statistics } from "@/components/home/statistics";
 import { Hero } from "@/components/home/hero";
 import { Services, Process, Gallery, About, Pricing, Experience, Galleries, Faq, Contact } from "@/components/home/sections";
 
@@ -11,6 +12,7 @@ export default function LandingPage() {
       <Services />
       <Process />
       <Gallery />
+      <Statistics />
       <About />
       <Pricing />
       <Experience />
