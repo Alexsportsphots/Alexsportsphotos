@@ -3,7 +3,7 @@ import { CourtLines } from "@/components/court-lines";
 
 export function Hero() {
   return (
-    <section className="flex flex-col bg-court text-paper desktop:grid desktop:grid-cols-[1.1fr_1fr]">
+    <section className="motion-hero flex flex-col bg-court text-paper desktop:grid desktop:grid-cols-[1.1fr_1fr]">
       <div className="relative flex items-center overflow-hidden px-6 pt-[38px] pb-[34px] desktop:px-14 desktop:pt-16 desktop:pb-14">
         <CourtLines className="top-1/2 -right-[100px] h-[78%] w-auto -translate-y-1/2 opacity-[.16] desktop:right-0" />
         <div className="relative w-full">
@@ -26,7 +26,7 @@ export function Hero() {
           </ul>
         </div>
       </div>
-      <figure className="relative m-0 h-[520px] desktop:h-auto desktop:min-h-[740px]">
+      <figure className="motion-hero-photo relative m-0 h-[520px] desktop:h-auto desktop:min-h-[740px]">
         <img className="absolute inset-0 h-full w-full object-cover object-[50%_38%]" src="/img/hero-1600.jpg" srcSet="/img/hero-800.jpg 800w, /img/hero-1600.jpg 1600w" sizes="(min-width: 900px) 48vw, 100vw" width="1600" height="2000" alt="Spieler von Frisch Auf! Göppingen mit der Nummer 6 holt im Sprung zum Wurf aus" fetchPriority="high" decoding="async" />
       </figure>
     </section>

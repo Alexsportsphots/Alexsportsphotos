@@ -39,7 +39,7 @@ export function Gallery() {
     <div className="mx-auto w-[min(1180px,calc(100%_-_2_*_clamp(20px,5vw,48px)))]">
       <h2 id="bilder">Impressionen aus den letzten Spielen</h2>
       <figure className="m-0">
-      <ul className="m-0 grid list-none grid-cols-2 gap-2.5 p-0 desktop:grid-cols-3 desktop:gap-3.5">
+      <ul className="motion-gallery m-0 grid list-none grid-cols-2 gap-2.5 p-0 desktop:grid-cols-3 desktop:gap-3.5">
 <li><img src="/img/fag-1-1600.jpg" srcSet="/img/fag-1-800.jpg 800w, /img/fag-1-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Göppinger Spieler mit der Nummer 6 springt über den Abwehrspieler zum Wurf" loading="lazy" decoding="async" /></li>
 <li><img src="/img/fag-2-1600.jpg" srcSet="/img/fag-2-800.jpg 800w, /img/fag-2-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Spieler wirft im Fallen auf das Tor, der Torwart streckt sich" loading="lazy" decoding="async" /></li>
 <li><img src="/img/fag-3-1600.jpg" srcSet="/img/fag-3-800.jpg 800w, /img/fag-3-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 50vw" width="1600" height="2000" alt="Torwart springt mit ausgebreiteten Armen gegen einen Wurf aus dem Rückraum" loading="lazy" decoding="async" /></li>
