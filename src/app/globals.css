@@ -151,3 +151,19 @@
 .stat-separator { width: .16em; }
 .stat-digit > span { display: block; }
 .stat-digit-outgoing { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+/* Separate consecutive light sections without adding lines at color changes. */
+main > section.bg-paper + section.bg-paper { position: relative; }
+main > section.bg-paper + section.bg-paper::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: min(1180px, calc(100% - 2 * clamp(20px, 5vw, 48px)));
+  height: 1px;
+  background: color-mix(in srgb, var(--color-court) 20%, transparent);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+main > section.bg-paper + section.bg-paper.pt-0 {
+  padding-top: clamp(48px, 6vw, 80px);
+}

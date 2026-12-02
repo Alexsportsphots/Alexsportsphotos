@@ -49,6 +49,10 @@ export function Gallery() {
       </ul>
       <figcaption className="mt-[18px] text-base opacity-75">Frisch Auf! Göppingen, B- und A-Jugend, November 2026</figcaption>
       </figure>
+      <div id="galerien" className="mt-7 flex flex-wrap gap-3">
+        <ButtonLink href="https://galerie.alexsportsphotos.de/" variant="ghost">Vollständige Spielgalerien ansehen</ButtonLink>
+        <ButtonLink href="#kontakt">Spiel anfragen</ButtonLink>
+      </div>
     </div>
   </section>
   );
@@ -70,7 +74,7 @@ export function About() {
 
 export function Pricing() {
   return (
-<section className="relative py-[clamp(56px,9vw,120px)] bg-paper text-court pt-0" aria-labelledby="preise">
+<section className="relative py-[clamp(56px,9vw,120px)] bg-paper text-court" aria-labelledby="preise">
     <div className="mx-auto w-[min(1180px,calc(100%_-_2_*_clamp(20px,5vw,48px)))] grid gap-7 desktop:grid-cols-[4fr_7fr] desktop:items-start desktop:gap-16 [&>h2]:desktop:text-[clamp(2.6rem,4vw,3.6rem)]">
       <h2 id="preise">Preise</h2>
       <div>
@@ -84,6 +88,7 @@ export function Pricing() {
         </table>
         <p className="text-base text-muted desktop:text-[1.1rem]">Alles oben Genannte ist inklusive. Bei längerer Anfahrt kann sich der Preis ändern, das sage ich euch vorher bei der Anfrage.</p>
         <p className="text-base text-muted desktop:text-[1.1rem]">Alle Preise sind Endpreise. Als Kleinunternehmer berechne ich keine Umsatzsteuer (§ 19 UStG).</p>
+        <div className="mt-7"><ButtonLink href="#kontakt">Spiel anfragen</ButtonLink></div>
       </div>
     </div>
   </section>
@@ -157,7 +162,7 @@ export function Contact() {
       <p className="text-[1.3rem] leading-[1.45] desktop:text-2xl">Schreibt mir Datum, Mannschaft und Halle. Ich melde mich schnell zurück, meistens noch am selben Tag.</p>
       <p className="text-[1.3rem] leading-[1.45] desktop:text-2xl">Noch kein Termin? Schreibt mir einfach, dass ihr Interesse habt. Dann suchen wir zusammen ein Spiel aus.</p>
       <div className="mt-7 flex flex-wrap gap-3">
-        
+
         <ButtonLink href="https://ig.me/m/alexsportsphotos.de" variant="primary">Auf Instagram schreiben</ButtonLink>
         <ButtonLink href="mailto:kontakt@alexsportsphotos.de?subject=Spiel%20anfragen&amp;body=Datum%3A%20%0D%0AVerein%20und%20Mannschaft%3A%20%0D%0AHalle%3A%20%0D%0A" variant="ghost">Mail schreiben</ButtonLink>
       </div>
