@@ -17,7 +17,7 @@ export function SiteMotion() {
       const animations: Animation[] = [];
       const cleanups: (() => void)[] = [];
       const targets = Array.from(document.querySelectorAll<HTMLElement>(
-        "main section:not(.motion-hero) h2, main section:not(.motion-hero) li, main section:not(.motion-hero) p, main section:not(.motion-hero) tr, main section:not(.motion-hero) details, main section:not(.motion-hero) address, main section:not(.motion-hero) .motion-button, .legal-copy > *, footer"
+        "main section:not(.motion-hero) h2, main section:not(.motion-hero) li, main section:not(.motion-hero) p, main section:not(.motion-hero) tr, main section:not(.motion-hero) details, main section:not(.motion-hero) address, main section:not(.motion-hero) .motion-button, .legal-copy > *, footer > div"
       ));
       const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
@@ -48,7 +48,14 @@ export function SiteMotion() {
       const update = () => {
         frame = 0;
         const distance = root.scrollHeight - window.innerHeight;
-        root.style.setProperty("--reading-progress", String(distance > 0 ? Math.min(1, Math.max(0, window.scrollY / distance)) : 0));
+        const remaining = distance - window.scrollY;
+        const wasComplete = root.hasAttribute("data-scroll-complete");
+        const reachedBottom = distance > 20 && remaining <= 3;
+        // A reset margin avoids retriggering during small overscroll bounces.
+        if (reachedBottom && !wasComplete) root.setAttribute("data-scroll-complete", "");
+        else if (wasComplete && (remaining > 80 || distance <= 20)) root.removeAttribute("data-scroll-complete");
+        const progress = reachedBottom ? 1 : distance > 0 ? Math.min(1, Math.max(0, window.scrollY / distance)) : 0;
+        root.style.setProperty("--reading-progress", String(progress));
       };
       const onScroll = () => { if (!frame) frame = requestAnimationFrame(update); };
       window.addEventListener("scroll", onScroll, { passive: true });
@@ -65,8 +72,6 @@ export function SiteMotion() {
               const y = (event.clientY - rect.top) / rect.height;
               card.style.setProperty("--photo-x", ((x - .5) * 12) + "px");
               card.style.setProperty("--photo-y", ((y - .5) * 12) + "px");
-              card.style.setProperty("--light-x", (x * 100) + "%");
-              card.style.setProperty("--light-y", (y * 100) + "%");
             });
           };
           const leave = () => {
@@ -92,6 +97,7 @@ export function SiteMotion() {
         cancelAnimationFrame(frame);
         cleanups.forEach((cleanup) => cleanup());
         root.style.removeProperty("--reading-progress");
+        root.removeAttribute("data-scroll-complete");
       };
     };
     setup();

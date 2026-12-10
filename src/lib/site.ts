@@ -11,6 +11,6 @@ export const site = {
 export const navigation = [
   { label: "Leistungen", href: "/#leistung" },
   { label: "Bilder", href: "/#bilder" },
-  { label: "Über mich", href: "/#ich" },
   { label: "Preise", href: "/#preise" },
+  { label: "Über mich", href: "/#ich" },
 ];
