@@ -2,11 +2,13 @@
 
 import { useEffect, useRef } from "react";
 
-// Update these totals when the photographer's real figures change.
+// Stand 10.12.2026, aus Pixieset + iCloud (nur Handball), Herleitung in der Tabelle "Website-Zahlen".
+// Ø = nur Einzelspiele mit eigener Galerie und 70 bis 220 Bildern (24 Spiele, Ø 138,1).
+// "plus" zeigt ein "+" hinter der Zahl, falls später bewusst gerundet wird.
 const statistics = [
-  { value: 1537, duration: 2600, steepness: 7.5, label: "Bearbeitete Bilder", detail: "Spielmomente. Ausgewählt und bearbeitet." },
-  { value: 41, duration: 2600, steepness: 7.5, label: "Fotografierte Spiele", detail: "Vom Anwurf bis zum letzten Jubel." },
-  { value: 34, duration: 2500, steepness: 3, label: "Teams vor der Kamera", detail: "Mannschaften und ihre Spielmomente." },
+  { value: 11439, plus: false, duration: 2600, steepness: 7.5, label: "Gelieferte Bilder", detail: "Spielmomente. Ausgewählt und bearbeitet." },
+  { value: 138, plus: false, duration: 2600, steepness: 7.5, label: "Bilder pro Spiel im Schnitt", detail: "Vom Anwurf bis zum letzten Jubel." },
+  { value: 66, plus: false, duration: 2500, steepness: 3, label: "Vereine fotografiert", detail: "Jugend, Damen und Herren." },
 ];
 const formatNumber = new Intl.NumberFormat("de-DE");
 
@@ -89,8 +91,9 @@ export function Statistics() {
                       <span data-digit-current>{character}</span>
                     </span>
                   ))}
+                  {stat.plus && <span aria-hidden="true">+</span>}
                 </span>
-                <span className="sr-only">{formatNumber.format(stat.value)}</span>
+                <span className="sr-only">{stat.plus ? "über " : ""}{formatNumber.format(stat.value)}</span>
               </dd>
               <dd className="order-3 m-0 mt-2 max-w-[28ch] text-base text-muted">{stat.detail}</dd>
             </div>
