@@ -1,5 +1,5 @@
 # Testadresse nicht bei Google anzeigen
-https://:project.pages.dev/*
+https://:name.:subdomain.workers.dev/*
   X-Robots-Tag: noindex
 
 /*
