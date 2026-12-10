@@ -7,10 +7,10 @@ import { useEffect, useRef } from "react";
 // Gebuchte Spiele = Spiele, die ein Team vorab gebucht hat (Stand 10.12.2026: 10).
 // "plus" zeigt ein "+" hinter der Zahl, falls später bewusst gerundet wird.
 const statistics = [
-  { value: 11439, plus: false, duration: 2600, steepness: 7.5, label: "Gelieferte Bilder", detail: "Spielmomente. Ausgewählt und bearbeitet." },
-  { value: 138, plus: false, duration: 2600, steepness: 7.5, label: "Bilder pro Spiel im Schnitt", detail: "Vom Anwurf bis zum letzten Jubel." },
-  { value: 10, plus: false, duration: 2200, steepness: 3, label: "Gebuchte Spiele", detail: "Von Teams vorab gebucht." },
-  { value: 66, plus: false, duration: 2500, steepness: 3, label: "Vereine fotografiert", detail: "Jugend, Damen und Herren." },
+  { value: 11439, plus: false, duration: 4200, steepness: 9, label: "Gelieferte Bilder", detail: "Spielmomente. Ausgewählt und bearbeitet." },
+  { value: 138, plus: false, duration: 4200, steepness: 8, label: "Bilder pro Spiel im Schnitt", detail: "Vom Anwurf bis zum letzten Jubel." },
+  { value: 10, plus: false, duration: 3800, steepness: 6, label: "Gebuchte Spiele", detail: "Von Teams vorab gebucht." },
+  { value: 66, plus: false, duration: 4000, steepness: 7, label: "Vereine fotografiert", detail: "Jugend, Damen und Herren." },
 ];
 const formatNumber = new Intl.NumberFormat("de-DE");
 
@@ -46,8 +46,8 @@ export function Statistics() {
       started = true;
       observer.disconnect();
       if (preference.matches) { finish(); return; }
-      // Briefly show zero; frame timestamps can precede performance.now().
-      const start = performance.now() + 90;
+      // Start right away; frame timestamps can precede performance.now(), hence Math.max below.
+      const start = performance.now();
       const tick = (now: number) => {
         const elapsed = Math.max(0, now - start);
         let running = false;
