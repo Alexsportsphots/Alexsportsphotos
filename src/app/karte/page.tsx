@@ -1,3 +1,4 @@
+import { site } from "@/lib/site";
 import type { Metadata } from "next";
 import { ButtonLink } from "@/components/button-link";
 import { CourtLines } from "@/components/court-lines";
@@ -13,7 +14,7 @@ export default function Page() {
     <p className="text-[1.3rem] leading-[1.45] desktop:text-2xl">Handball-Fotograf aus Augsburg. Die meisten Bilder sind direkt nach Abpfiff online.</p>
     <div className="mt-7 flex flex-wrap gap-3 flex-col [&>a]:text-center">
       <ButtonLink href="/alexsportsphotos.vcf" download variant="primary">Kontakt speichern</ButtonLink>
-      <ButtonLink href="https://galerie.alexsportsphotos.de/" variant="ghost">Zu den Galerien</ButtonLink>
+      <ButtonLink href={site.galleries} variant="ghost">Zu den Galerien</ButtonLink>
       <ButtonLink href="/" variant="ghost">Zur Website</ButtonLink>
     </div>
     <h2 className="mt-11 text-[2rem]">Spiel anfragen</h2>

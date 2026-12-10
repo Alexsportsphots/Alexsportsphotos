@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { navigation } from "@/lib/site";
+import { navigation, site } from "@/lib/site";
 import { ButtonLink } from "./button-link";
 
 function useScrolled(threshold = 12) {
@@ -49,10 +49,10 @@ export function SiteHeader() {
     <div className="h-20 shrink-0 bg-court desktop:h-24">
       <header className={`fixed inset-x-0 top-0 z-50 bg-court text-paper motion-safe:transition-shadow motion-safe:duration-300 ${scrolled ? "shadow-[0_1px_0_rgba(255,255,255,.1),0_8px_24px_-12px_rgba(0,0,0,.55)]" : ""}`}>
         <div className={`mx-auto flex w-[calc(100%-40px)] max-w-[1440px] items-center justify-between gap-3 motion-safe:transition-[height] motion-safe:duration-300 desktop:w-[calc(100%-112px)] desktop:gap-7 ${scrolled ? "h-16 desktop:h-[72px]" : "h-20 desktop:h-24"}`}>
-          <Link href="/" className="shrink-0 font-display text-2xl font-extrabold tracking-[.01em] no-underline desktop:text-[1.9rem]">
+          <Link href="/" className="shrink-0 font-display text-[1.3rem] min-[400px]:text-2xl font-extrabold tracking-[.01em] no-underline desktop:text-[1.9rem]">
             Alexsportsphotos<span className="text-accent" aria-hidden="true">.</span>
           </Link>
-          <div className="ml-auto flex items-center">
+          <div className="ml-auto flex shrink-0 items-center">
             <nav aria-label="Hauptnavigation" className="mr-8 hidden items-center gap-9 border-r border-white/15 pr-8 desktop:flex">
               {navigation.map(({ label, href }, index) => {
                 const isActive = active === sectionIds[index];
@@ -68,7 +68,10 @@ export function SiteHeader() {
                 );
               })}
             </nav>
-            <ButtonLink href="/#kontakt" compact>Spiel anfragen</ButtonLink>
+            <div className="flex items-center gap-1.5 min-[400px]:gap-2 desktop:gap-3">
+              <ButtonLink href={site.galleries} variant="ghost" compact>Galerien</ButtonLink>
+              <ButtonLink href="/#kontakt" compact>Spiel anfragen</ButtonLink>
+            </div>
           </div>
         </div>
       </header>

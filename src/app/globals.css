@@ -57,6 +57,7 @@
 @layer components {
   .legal-copy h1 { @apply mb-8 text-[clamp(3rem,7vw,5rem)] leading-[.95]; }
   .legal-copy h2 { @apply mt-[34px] mb-2.5 text-[1.9rem] leading-[.95]; }
+  .legal-copy h3 { @apply mt-5 mb-1.5 text-[1.35rem] leading-none; }
   .legal-copy a { @apply underline underline-offset-4; }
   .faq-item summary { @apply relative cursor-pointer list-none py-[18px] pr-10 text-[1.15rem] font-semibold desktop:text-[1.3rem]; }
   .faq-item summary::-webkit-details-marker { display: none; }

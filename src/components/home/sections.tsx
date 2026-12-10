@@ -1,6 +1,7 @@
+import { site } from "@/lib/site";
 import { PhotoGallery } from "@/components/photo-gallery";
 import { ButtonLink } from "@/components/button-link";
-import { CourtLines } from "@/components/court-lines";
+import { CourtFull } from "@/components/court-full";
 
 export function Services() {
   return (
@@ -44,7 +45,7 @@ export function Gallery() {
       <figcaption className="mt-[18px] text-base opacity-75">Frisch Auf! Göppingen, B- und A-Jugend, November 2026</figcaption>
       </figure>
       <div id="galerien" className="mt-7 flex flex-wrap gap-3">
-        <ButtonLink href="https://galerie.alexsportsphotos.de/" variant="ghost">Vollständige Spielgalerien ansehen</ButtonLink>
+        <ButtonLink href={site.galleries} variant="ghost">Vollständige Spielgalerien ansehen</ButtonLink>
       </div>
     </div>
   </section>
@@ -118,7 +119,7 @@ export function Galleries() {
         <p className="text-[1.3rem] leading-[1.45] desktop:text-2xl">Schaut euch an, wie ein Spiel bei mir aussieht. Gebuchte Teams bekommen ihren Galerie-Link direkt von mir.</p>
         <p className="text-[1.3rem] leading-[1.45] desktop:text-2xl">Gefällt euch, was ihr seht? Dann reserviert euch gleich ein Spiel.</p>
         <div className="mt-7 flex flex-wrap gap-3">
-          <ButtonLink href="https://galerie.alexsportsphotos.de/" variant="ink">Zu den Galerien</ButtonLink>
+          <ButtonLink href={site.galleries} variant="ink">Zu den Galerien</ButtonLink>
           <ButtonLink href="#kontakt" variant="outline">Spiel reservieren</ButtonLink>
         </div>
       </div>
@@ -148,16 +149,17 @@ export function Faq() {
 
 export function Contact() {
   return (
-<section className="relative py-[clamp(56px,9vw,120px)] relative overflow-hidden bg-court-deep text-paper [&>svg]:top-1/2 [&>svg]:right-0 [&>svg]:h-[125%] [&>svg]:w-auto [&>svg]:-translate-y-1/2 [&>svg]:opacity-25 [&>svg]:desktop:opacity-40" id="kontakt" aria-labelledby="anfrage">
-    <CourtLines />
+<section className="relative py-[clamp(56px,9vw,120px)] relative overflow-hidden bg-court-deep text-paper" id="kontakt" aria-labelledby="anfrage">
+    <CourtFull className="top-1/2 left-1/2 w-[92%] -translate-x-1/2 -translate-y-1/2 opacity-[.09] desktop:left-auto desktop:right-[4%] desktop:w-[50%] desktop:translate-x-0 desktop:opacity-[.13]" />
     <div className="mx-auto w-[min(1180px,calc(100%_-_2_*_clamp(20px,5vw,48px)))] relative [&>h2]:mb-[22px] [&>h2]:max-w-[11ch] [&>h2]:text-[clamp(3rem,8vw,6.4rem)]">
       <h2 id="anfrage">Euer Spiel anfragen</h2>
       <p className="text-[1.3rem] leading-[1.45] desktop:text-2xl">Schreibt mir Datum, Mannschaft und Halle. Ich melde mich schnell zurück, meistens noch am selben Tag.</p>
       <p className="text-[1.3rem] leading-[1.45] desktop:text-2xl">Noch kein Termin? Schreibt mir einfach, dass ihr Interesse habt. Dann suchen wir zusammen ein Spiel aus.</p>
       <div className="mt-7 flex flex-wrap gap-3">
 
-        <ButtonLink href="https://ig.me/m/alexsportsphotos.de" variant="primary">Auf Instagram schreiben</ButtonLink>
-        <ButtonLink href="mailto:kontakt@alexsportsphotos.de?subject=Spiel%20anfragen&amp;body=Datum%3A%20%0D%0AVerein%20und%20Mannschaft%3A%20%0D%0AHalle%3A%20%0D%0A" variant="ghost">Mail schreiben</ButtonLink>
+        <ButtonLink href={site.instagramMessage} variant="primary">Auf Instagram schreiben</ButtonLink>
+        {site.showWhatsappButton && <ButtonLink href={site.whatsapp} variant="ghost">Auf WhatsApp schreiben</ButtonLink>}
+        <ButtonLink href={site.mailInquiry} variant="ghost">Mail schreiben</ButtonLink>
       </div>
       <address className="mt-[22px] font-medium not-italic opacity-85">kontakt@alexsportsphotos.de</address>
     </div>

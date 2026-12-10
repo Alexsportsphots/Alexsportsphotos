@@ -2,7 +2,7 @@
 /index.html / 301
 /landingpage / 301
 # Feste Adressen (zuerst)
-/galerien            https://galerie.alexsportsphotos.de/   302
+/galerien            https://galerie.grosu-alexandru-2017.workers.dev/   302
 /insta               https://www.instagram.com/alexsportsphotos.de/   302
 /policy/impressum/   /impressum   301
 /policy/terms/       /impressum   301
@@ -10,4 +10,4 @@
 /datenschutz/        /datenschutz 301
 /karte/              /karte       301
 # Alte Pixieset-Galerielinks (alexsportsphotos.de/name/) zur neuen Galerie-Adresse
-/:galerie/           https://galerie.alexsportsphotos.de/:galerie/   301
+/:galerie/           https://galerie.grosu-alexandru-2017.workers.dev/:galerie/   302
