@@ -24,9 +24,9 @@ export function HeroStack() {
     <figure className="motion-hero-photo relative m-0 flex items-center justify-center overflow-hidden bg-court-deep px-2 py-4 desktop:min-h-[740px] desktop:p-3">
       <div className="relative aspect-[10/11] w-full max-w-[600px] desktop:h-full desktop:max-h-[900px] desktop:w-auto desktop:max-w-full">
         {shots.map(({ src, alt, pos }) => (
-          <img key={src} className={`${frame} w-[42%] ${pos}`} src={`/img/${src}-800.jpg`} srcSet={`/img/${src}-800.jpg 800w, /img/${src}-1600.jpg 1600w`} sizes="(min-width: 900px) 22vw, 42vw" width="800" height="1000" alt={alt} fetchPriority="high" decoding="async" style={{ backgroundImage: `url(${preview[src]})` }} />
+          <img key={src} className={`${frame} w-[42%] ${pos}`} src={`/img/${src}-800.jpg`} srcSet={`/img/${src}-480.jpg 480w, /img/${src}-800.jpg 800w, /img/${src}-1600.jpg 1600w`} sizes="(min-width: 900px) 22vw, 42vw" width="800" height="1000" alt={alt} fetchPriority="high" decoding="async" style={{ backgroundImage: `url(${preview[src]})` }} />
         ))}
-        <img className={`${frame} left-1/2 top-1/2 z-[5] w-[45%] -translate-x-1/2 -translate-y-1/2 -rotate-[1.5deg]`} src="/img/stack-main-800.jpg" srcSet="/img/stack-main-800.jpg 800w, /img/stack-main-1600.jpg 1600w" sizes="(min-width: 900px) 24vw, 45vw" width="800" height="1000" alt="Spieler von Frisch Auf! Göppingen mit der Nummer 9 im Sprungwurf unter dem Hallendach" fetchPriority="high" decoding="async" style={{ backgroundImage: `url(${preview["stack-main"]})` }} />
+        <img className={`${frame} left-1/2 top-1/2 z-[5] w-[45%] -translate-x-1/2 -translate-y-1/2 -rotate-[1.5deg]`} src="/img/stack-main-800.jpg" srcSet="/img/stack-main-480.jpg 480w, /img/stack-main-800.jpg 800w, /img/stack-main-1600.jpg 1600w" sizes="(min-width: 900px) 24vw, 45vw" width="800" height="1000" alt="Spieler von Frisch Auf! Göppingen mit der Nummer 9 im Sprungwurf unter dem Hallendach" fetchPriority="high" decoding="async" style={{ backgroundImage: `url(${preview["stack-main"]})` }} />
       </div>
     </figure>
   );
