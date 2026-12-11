@@ -7,11 +7,15 @@ https://:name.:subdomain.workers.dev/*
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000
+  Cross-Origin-Opener-Policy: same-origin
   Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self' 'unsafe-inline'; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
 /img/*
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=2592000
 /alexsportsphotos.vcf
   Content-Type: text/vcard; charset=utf-8
   Content-Disposition: attachment; filename="Alexandru-Grosu.vcf"
