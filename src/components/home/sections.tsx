@@ -102,7 +102,7 @@ export function Experience() {
           <li><strong>SG 1871 Augsburg/Gersthofen</strong></li>
         </ul>
         <p className="mt-7 mb-3 text-[1.15rem] font-semibold">Außerdem</p>
-        <ul className="m-0 flex list-none flex-wrap gap-x-[26px] gap-y-2.5 p-0 [&>li]:border-l-[3px] [&>li]:border-paper/40 [&>li]:pl-2.5 [&>li]:text-[1.15rem] [&>li]:font-medium"><li>TSV Friedberg</li><li>TSV Haunstetten</li><li>TSV Königsbrunn</li><li>LEW-Cup</li><li>Rasenturniere in Günzburg und Gundelfingen</li><li>Qualis in Kempten, Fürstenfeldbruck, Schwabmünchen und Forstenried</li></ul>
+        <ul className="m-0 flex list-none flex-wrap gap-x-[26px] gap-y-2.5 p-0 [&>li]:text-[1.15rem] [&>li]:font-medium"><li>TSV Friedberg</li><li>TSV Haunstetten</li><li>TSV Königsbrunn</li><li>LEW-Cup</li><li>Rasenturniere in Günzburg und Gundelfingen</li><li>Qualis in Kempten, Fürstenfeldbruck, Schwabmünchen und Forstenried</li></ul>
         <p className="text-[1.3rem] leading-[1.45] desktop:text-2xl mt-8">Bei Turnieren und Qualis zahlt ihr einen Preis pro Tag, egal wie viele Spiele es werden. Fragt früh an, dann plane ich den Tag mit euch.</p>
       </div>
     </div>

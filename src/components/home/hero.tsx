@@ -9,14 +9,13 @@ export function Hero() {
         <CourtFull className="top-1/2 left-1/2 w-[92%] -translate-x-1/2 -translate-y-1/2 opacity-[.07]" />
         <div className="relative w-full">
           <hgroup>
-            <p className="mb-[22px] text-[.8rem] font-semibold tracking-[.14em] text-accent uppercase desktop:mb-7 desktop:text-[.9rem]">Handballfotografie aus Augsburg</p>
             <h1 className="text-[clamp(3.1rem,10vw,5.6rem)] leading-[.98] tracking-[-.015em] desktop:text-[clamp(4rem,6.6vw,7rem)]">
               <span className="block">Euer Spiel.</span>{" "}
               <span className="block">Die Bilder noch</span>{" "}
               <span className="block">vor dem Duschen.</span>
             </h1>
           </hgroup>
-          <p className="mt-[22px] max-w-[41ch] text-[1.05rem] leading-[1.55] text-[#d4d8e0] desktop:mt-7 desktop:text-[1.2rem]">Handballfotos für euer Team. Vom Jugendspiel bis zur Jugendbundesliga – in Bayern und Baden-Württemberg.</p>
+          <p className="mt-[22px] max-w-[41ch] text-[1.05rem] leading-[1.55] text-[#d4d8e0] desktop:mt-7 desktop:text-[1.2rem]">Handballfotograf aus Augsburg. Vom Jugendspiel bis zur Jugendbundesliga – in Bayern und Baden-Württemberg.</p>
           <div className="mt-[30px] flex flex-wrap gap-3.5">
             <ButtonLink href="/#kontakt">Spiel anfragen</ButtonLink>
             <ButtonLink href="/#bilder" variant="ghost">Bilder ansehen</ButtonLink>
