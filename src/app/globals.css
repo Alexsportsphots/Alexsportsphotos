@@ -29,7 +29,7 @@
   --color-court: #14213d;
   --color-court-mid: #26385f;
   --color-court-deep: #0d172b;
-  --color-paper: #f0eee9;
+  --color-paper: #f2f4f8;
   --color-muted: #4a5368;
   --color-accent: #f26b1d;
   --color-accent-hover: #ff8238;
@@ -197,8 +197,8 @@ main > section.bg-paper + section.bg-paper.pt-0 {
 .photo-lightbox::backdrop { background: transparent; }
 .lightbox-layout { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: 100%; padding: max(12px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
 .lightbox-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 12px; }
-.lightbox-control { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 16px; border: 1px solid #f0eee933; border-radius: 3px; background: transparent; color: var(--color-paper); font: inherit; font-size: 1rem; cursor: pointer; }
-.lightbox-control:hover { background: #f0eee914; border-color: #f0eee977; }
+.lightbox-control { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 16px; border: 1px solid #f2f4f833; border-radius: 3px; background: transparent; color: var(--color-paper); font: inherit; font-size: 1rem; cursor: pointer; }
+.lightbox-control:hover { background: #f2f4f814; border-color: #f2f4f877; }
 .lightbox-image-area { display: flex; min-height: 0; margin: 0; align-items: center; justify-content: center; touch-action: pinch-zoom; }
 .lightbox-image { transform-origin: top left; box-shadow: 0 24px 80px #0005; width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; }
 .lightbox-bottom { display: flex; flex-direction: column; align-items: center; gap: 12px; padding-top: 16px; }
