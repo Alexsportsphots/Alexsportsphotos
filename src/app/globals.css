@@ -69,7 +69,7 @@
 /* A single motion language: quick feedback, soft landings, photography first. */
 .reading-progress {
   position: fixed; inset: 0 0 auto; height: 3px; z-index: 80;
-  background: var(--color-accent); transform-origin: left;
+  background: rgb(240 238 233 / .55); transform-origin: left;
   transform: scaleX(var(--reading-progress, 0)); pointer-events: none;
 }
 .motion-hero-photo { overflow: hidden; }
@@ -117,8 +117,6 @@
     .motion-button:hover { transform: translateY(-3px); box-shadow: 0 10px 24px -12px #0006; }
     .motion-button:hover::after { transform: translateX(150%) skewX(-15deg); }
     .motion-gallery li:hover img { transform: scale(1.07) translate(var(--photo-x, 0px), var(--photo-y, 0px)); filter: saturate(1.08); }
-    main section[aria-labelledby="ablauf"] li:hover > span { color: var(--color-accent); transform: translateY(-5px); }
-    main section[aria-labelledby="leistung"] li:hover { border-color: var(--color-accent); }
     main section[aria-labelledby="preise"] tr:hover { background-color: #14213d06; }
   }
 }
@@ -173,7 +171,7 @@ main > section.bg-paper + section.bg-paper.pt-0 {
     inset: 0 0 auto;
     height: 2px;
     pointer-events: none;
-    background: linear-gradient(90deg, transparent, var(--color-accent) 25%, var(--color-accent) 75%, transparent);
+    background: linear-gradient(90deg, transparent, rgb(240 238 233 / .35) 25%, rgb(240 238 233 / .35) 75%, transparent);
     transform: scaleX(0);
     opacity: 0;
     transition: transform 900ms cubic-bezier(.16,1,.3,1), opacity 350ms;
@@ -185,8 +183,8 @@ main > section.bg-paper + section.bg-paper.pt-0 {
 }
 @keyframes reading-complete {
   0% { filter: brightness(1); box-shadow: 0 0 0 transparent; }
-  35% { filter: brightness(1.45); box-shadow: 0 0 18px 3px #f26b1d88; }
-  100% { filter: brightness(1); box-shadow: 0 0 5px #f26b1d44; }
+  35% { filter: brightness(1.45); box-shadow: 0 0 18px 3px rgb(240 238 233 / .35); }
+  100% { filter: brightness(1); box-shadow: 0 0 5px rgb(240 238 233 / .2); }
 }
 /* Native modal dialog: focus stays inside and the header remains underneath. */
 .photo-lightbox {

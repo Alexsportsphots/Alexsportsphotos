@@ -86,7 +86,7 @@ export function Statistics() {
           {statistics.map((stat, index) => (
             <div key={stat.label} className={`flex flex-col border-t border-court/15 pt-6 desktop:pt-0 desktop:border-t-0 ${index > 0 ? "desktop:border-l desktop:pl-8" : "desktop:pr-8"}`}>
               <dt className="order-2 mt-3 text-xl font-semibold">{stat.label}</dt>
-              <dd className="order-1 m-0 font-display text-[clamp(5rem,15vw,8rem)] desktop:text-[clamp(4.5rem,6.4vw,6.75rem)] leading-[.9] font-extrabold tracking-[-.03em] text-accent tabular-nums">
+              <dd className="order-1 m-0 font-display text-[clamp(5rem,15vw,8rem)] desktop:text-[clamp(4.5rem,6.4vw,6.75rem)] leading-[.9] font-extrabold tracking-[-.03em] text-court tabular-nums">
                 <span aria-hidden="true" data-stat-number className="stat-number">
                   {Array.from(formatNumber.format(stat.value)).map((character, digitIndex) => (
                     <span key={digitIndex} data-digit className={character === "." ? "stat-digit stat-separator" : "stat-digit"}>
