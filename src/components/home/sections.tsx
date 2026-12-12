@@ -120,7 +120,7 @@ export function Galleries() {
         <p className="text-[1.3rem] leading-[1.45] desktop:text-2xl">Gefällt euch, was ihr seht? Dann reserviert euch gleich ein Spiel.</p>
         <div className="mt-7 flex flex-wrap gap-3">
           <ButtonLink href={site.galleries} variant="ink">Zu den Galerien</ButtonLink>
-          <ButtonLink href="#kontakt" variant="outline">Spiel reservieren</ButtonLink>
+          <ButtonLink href="#kontakt">Spiel reservieren</ButtonLink>
         </div>
       </div>
     </div>

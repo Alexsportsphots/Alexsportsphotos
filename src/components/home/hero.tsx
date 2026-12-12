@@ -9,7 +9,7 @@ export function Hero() {
         <CourtFull className="top-1/2 left-1/2 w-[92%] -translate-x-1/2 -translate-y-1/2 opacity-[.07]" />
         <div className="relative w-full">
           <hgroup>
-            <p className="mb-[22px] text-[.8rem] font-semibold tracking-[.14em] text-accent uppercase desktop:mb-7 desktop:text-[.9rem]">Handballfotografie aus Augsburg</p>
+            <p className="mb-[22px] text-[.8rem] font-semibold tracking-[.14em] text-[#c7ced9] uppercase desktop:mb-7 desktop:text-[.9rem]">Handballfotografie aus Augsburg</p>
             <h1 className="text-[clamp(3.1rem,10vw,5.6rem)] leading-[.98] tracking-[-.015em] desktop:text-[clamp(4rem,6.6vw,7rem)]">
               <span className="block">Euer Spiel.</span>{" "}
               <span className="block">Die Bilder noch</span>{" "}
